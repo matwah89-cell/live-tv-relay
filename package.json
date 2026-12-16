@@ -3,5 +3,5 @@
   "name": "live-tv-relay",
   "version": "1.0.0",
   "private": true,
-  "description": "Authorized HLS streaming player project"
+  "description": "Private live TV player control panel"
 }
